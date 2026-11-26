@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Functions - Aayush Chaudhary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>Topic 3: Functions</h1>
+      <p>HTML, CSS &amp; JavaScript Assignment &mdash; Aayush Chaudhary</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container nav-links">
+      <a href="index.html">Home</a>
+      <a href="array.html">Array Manipulation</a>
+      <a href="object.html">Object Manipulation</a>
+      <a href="functions.html" class="active">Functions</a>
+      <a href="dom.html">DOM Manipulation</a>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+
+    <section class="intro-box">
+      <h2>JavaScript Functions (Q1 &ndash; Q10 &amp; Bonus Q11)</h2>
+      <p>
+        These programs cover creating and calling functions, parameters and arguments,
+        <code>return</code> values, conditional checks inside functions, array processing,
+        arrow functions (<code>=&gt;</code>), and a multi-function Student Result Management System.
+      </p>
+    </section>
+
+    <!-- Q1 -->
+    <section class="question-card">
+      <h3>Q1. Create and Call a Function</h3>
+      <p class="question-desc">Create a function called <code>greet()</code> that displays <code>"Welcome to JavaScript Programming!"</code>.</p>
+      <div id="func-q1-output" class="output-box"></div>
+    </section>
+
+    <!-- Q2 -->
+    <section class="question-card">
+      <h3>Q2. Function with Parameters</h3>
+      <p class="question-desc">Create a function called <code>displayName(name)</code> that displays <code>"Hello, Ram! Welcome to the class."</code>.</p>
+      <div id="func-q2-output" class="output-box"></div>
+    </section>
+
+    <!-- Q3 -->
+    <section class="question-card">
+      <h3>Q3. Add Two Numbers Using a Function</h3>
+      <p class="question-desc">Create <code>addNumbers(a, b)</code> to calculate and display the sum of two numbers (e.g., 10 and 20).</p>
+      <div id="func-q3-output" class="output-box"></div>
+    </section>
+
+    <!-- Q4 -->
+    <section class="question-card">
+      <h3>Q4. Find the Square of a Number</h3>
+      <p class="question-desc">Create <code>findSquare(number)</code> to calculate and display the square of a number (e.g., 5).</p>
+      <div id="func-q4-output" class="output-box"></div>
+    </section>
+
+    <!-- Q5 -->
+    <section class="question-card">
+      <h3>Q5. Function with Return Value</h3>
+      <p class="question-desc">Create <code>calculateArea(length, width)</code> that returns the area of a rectangle (e.g., 10 and 5).</p>
+      <div id="func-q5-output" class="output-box"></div>
+    </section>
+
+    <!-- Q6 -->
+    <section class="question-card">
+      <h3>Q6. Check Even or Odd Using a Function</h3>
+      <p class="question-desc">Create <code>checkEvenOdd(number)</code> using the modulus operator <code>%</code> to check if a number is Even or Odd.</p>
+      <div id="func-q6-output" class="output-box"></div>
+    </section>
+
+    <!-- Q7 -->
+    <section class="question-card">
+      <h3>Q7. Find the Largest of Two Numbers</h3>
+      <p class="question-desc">Create <code>findLargest(num1, num2)</code> using <code>if</code>, <code>else if</code>, and <code>else</code>.</p>
+      <div id="func-q7-output" class="output-box"></div>
+    </section>
+
+    <!-- Q8 -->
+    <section class="question-card">
+      <h3>Q8. Calculate the Sum of Array Elements Using a Function</h3>
+      <p class="question-desc">Create <code>calculateSum(numbers)</code> that uses a <code>for</code> loop and returns the total sum.</p>
+      <div id="func-q8-output" class="output-box"></div>
+    </section>
+
+    <!-- Q9 -->
+    <section class="question-card">
+      <h3>Q9. Create a Function to Calculate Student Grades</h3>
+      <p class="question-desc">Create <code>calculateGrade(marks)</code> for 90&ndash;100 (A+), 80&ndash;89 (A), 70&ndash;79 (B), 60&ndash;69 (C), 50&ndash;59 (D), Below 50 (F), plus invalid marks check.</p>
+      <div id="func-q9-output" class="output-box"></div>
+    </section>
+
+    <!-- Q10 -->
+    <section class="question-card">
+      <h3>Q10. Create an Arrow Function</h3>
+      <p class="question-desc">Create an arrow function <code>multiplyNumbers</code> that accepts two numbers and returns their product.</p>
+      <div id="func-q10-output" class="output-box"></div>
+    </section>
+
+    <!-- Bonus Q11 -->
+    <section class="question-card bonus-card">
+      <h3>Bonus Q11. Student Result Management System Using Functions</h3>
+      <p class="question-desc">
+        Uses separate functions: <code>getStudentName()</code>, <code>getMarks()</code>, <code>calculateTotal()</code>,
+        <code>calculatePercentage()</code>, <code>calculateGrade()</code>, <code>checkResult()</code>, and <code>displayResult()</code>.
+      </p>
+      <button type="button" class="btn" onclick="displayResult()">Run Bonus Q11 (Enter Name &amp; Marks)</button>
+      <div id="func-q11-output" class="output-box">Click the button above to enter student name and 3 subject marks using prompt().</div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Aayush Chaudhary | HTML, CSS &amp; JavaScript Assignment</p>
+    </div>
+  </footer>
+
+  <script src="functions.js"></script>
+</body>
+</html>

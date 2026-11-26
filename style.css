@@ -1,0 +1,379 @@
+/* Basic Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f7fb;
+  color: #222222;
+  line-height: 1.6;
+}
+
+/* Centered page container */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Header */
+.site-header {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  padding: 24px 0;
+}
+
+.site-header h1 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.site-header p {
+  font-size: 15px;
+  color: #e0e7ff;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #1e3a8a;
+  border-bottom: 3px solid #2563eb;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 16px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  background-color: #2563eb;
+}
+
+.nav-links a.active {
+  background-color: #3b82f6;
+  font-weight: bold;
+}
+
+/* Main Content Area */
+.main-content {
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+
+/* Intro Section */
+.intro-box {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-left: 5px solid #2563eb;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.intro-box h2 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.intro-box p {
+  margin-bottom: 8px;
+}
+
+.note-text {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #1e40af;
+}
+
+/* Home Page Topic Cards */
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.topic-card {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.topic-card h3 {
+  color: #1d4ed8;
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+.topic-card p {
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+.question-count {
+  font-weight: bold;
+  color: #1e3a8a;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-secondary {
+  background-color: #4b5563;
+}
+
+.btn-secondary:hover {
+  background-color: #374151;
+}
+
+.btn-danger {
+  background-color: #dc2626;
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+.btn-danger:hover {
+  background-color: #b91c1c;
+}
+
+.btn-red {
+  background-color: #dc2626;
+}
+
+.btn-red:hover {
+  background-color: #b91c1c;
+}
+
+.btn-green {
+  background-color: #16a34a;
+}
+
+.btn-green:hover {
+  background-color: #15803d;
+}
+
+.btn-blue {
+  background-color: #2563eb;
+}
+
+.btn-blue:hover {
+  background-color: #1d4ed8;
+}
+
+/* Question Cards on Topic Pages */
+.question-card {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+}
+
+.question-card.bonus-card {
+  border-left: 5px solid #1d4ed8;
+  background-color: #f8fafc;
+}
+
+.question-card h3 {
+  color: #1e3a8a;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.question-desc {
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 12px;
+}
+
+/* Output Box for JS Console/Page Results */
+.output-box {
+  background-color: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 12px;
+  margin-top: 10px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+  white-space: pre-wrap;
+  color: #111827;
+}
+
+/* Form Elements */
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+  width: 100%;
+  max-width: 380px;
+  padding: 8px 10px;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+/* DOM Specific Helpers */
+.demo-box {
+  border: 1px dashed #94a3b8;
+  background-color: #f9fafb;
+  padding: 14px;
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+.simple-list {
+  margin-left: 22px;
+  margin-top: 10px;
+}
+
+.simple-list li {
+  margin-bottom: 4px;
+}
+
+.dom-image {
+  width: 180px;
+  height: 150px;
+  display: block;
+  margin-bottom: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.message-text {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.error-msg {
+  color: #dc2626;
+}
+
+.success-msg {
+  color: #16a34a;
+}
+
+/* DOM Q10 CSS Classes */
+.dom-blue-heading {
+  color: blue;
+}
+
+.dom-styled-para {
+  background-color: lightgray;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 8px;
+}
+
+/* Table Styles (Bonus DOM Q11) */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background-color: #eff6ff;
+  color: #1e3a8a;
+}
+
+/* Code inline tags */
+code {
+  background-color: #e5e7eb;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 13px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #1e3a8a;
+  color: #e0e7ff;
+  text-align: center;
+  padding: 16px 0;
+  font-size: 14px;
+}
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 700px) {
+  .topics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header h1 {
+    font-size: 22px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

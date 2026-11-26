@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160">
+  <rect width="200" height="160" fill="#eff6ff" rx="10"/>
+  <!-- Floppy Dog Ears -->
+  <ellipse cx="55" cy="82" rx="15" ry="30" transform="rotate(15 55 82)" fill="#78350f"/>
+  <ellipse cx="145" cy="82" rx="15" ry="30" transform="rotate(-15 145 82)" fill="#78350f"/>
+  <!-- Dog Head -->
+  <circle cx="100" cy="76" r="40" fill="#b45309"/>
+  <!-- Muzzle -->
+  <ellipse cx="100" cy="88" rx="22" ry="16" fill="#fde68a"/>
+  <!-- Eyes -->
+  <circle cx="84" cy="68" r="5" fill="#1f2937"/>
+  <circle cx="116" cy="68" r="5" fill="#1f2937"/>
+  <circle cx="85" cy="66" r="1.5" fill="#ffffff"/>
+  <circle cx="117" cy="66" r="1.5" fill="#ffffff"/>
+  <!-- Nose -->
+  <ellipse cx="100" cy="82" rx="7" ry="5" fill="#1f2937"/>
+  <!-- Mouth and Tongue -->
+  <path d="M91,92 Q100,99 109,92" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <ellipse cx="100" cy="100" rx="5" ry="6" fill="#f43f5e"/>
+  <text x="100" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1e3a8a">Dog</text>
+</svg>

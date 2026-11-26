@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Object Manipulation - Aayush Chaudhary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>Topic 2: Object Manipulation</h1>
+      <p>HTML, CSS &amp; JavaScript Assignment &mdash; Aayush Chaudhary</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container nav-links">
+      <a href="index.html">Home</a>
+      <a href="array.html">Array Manipulation</a>
+      <a href="object.html" class="active">Object Manipulation</a>
+      <a href="functions.html">Functions</a>
+      <a href="dom.html">DOM Manipulation</a>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+
+    <section class="intro-box">
+      <h2>Object Manipulation (Q1 &ndash; Q10 &amp; Bonus Q11)</h2>
+      <p>
+        These programs demonstrate JavaScript objects using curly braces <code>{}</code>, dot notation,
+        adding/updating/deleting properties, checking properties with the <code>in</code> operator,
+        and looping with <code>for...in</code>.
+      </p>
+    </section>
+
+    <!-- Q1 -->
+    <section class="question-card">
+      <h3>Q1. Create and Display an Object</h3>
+      <p class="question-desc">Create an object called <code>student</code> (name: "Ram", age: 20, section: "A", course: "JavaScript") and display all details.</p>
+      <div id="object-q1-output" class="output-box"></div>
+    </section>
+
+    <!-- Q2 -->
+    <section class="question-card">
+      <h3>Q2. Access Object Properties</h3>
+      <p class="question-desc">Create an object called <code>employee</code> and display only the employee's name and salary using dot notation.</p>
+      <div id="object-q2-output" class="output-box"></div>
+    </section>
+
+    <!-- Q3 -->
+    <section class="question-card">
+      <h3>Q3. Add New Properties to an Object</h3>
+      <p class="question-desc">Create a <code>book</code> object and add <code>publisher: "ABC Publication"</code> and <code>pages: 250</code>.</p>
+      <div id="object-q3-output" class="output-box"></div>
+    </section>
+
+    <!-- Q4 -->
+    <section class="question-card">
+      <h3>Q4. Update Object Properties</h3>
+      <p class="question-desc">Create a <code>mobile</code> object and update price to <code>30000</code> and color to <code>"Blue"</code>.</p>
+      <div id="object-q4-output" class="output-box"></div>
+    </section>
+
+    <!-- Q5 -->
+    <section class="question-card">
+      <h3>Q5. Delete a Property from an Object</h3>
+      <p class="question-desc">Create a <code>car</code> object and remove the <code>color</code> property using the <code>delete</code> keyword.</p>
+      <div id="object-q5-output" class="output-box"></div>
+    </section>
+
+    <!-- Q6 -->
+    <section class="question-card">
+      <h3>Q6. Check Whether a Property Exists</h3>
+      <p class="question-desc">Create a <code>user</code> object and check if it contains the <code>email</code> property using the <code>in</code> operator.</p>
+      <div id="object-q6-output" class="output-box"></div>
+    </section>
+
+    <!-- Q7 -->
+    <section class="question-card">
+      <h3>Q7. Loop Through an Object</h3>
+      <p class="question-desc">Create a <code>product</code> object and display all property names and values using a <code>for...in</code> loop.</p>
+      <div id="object-q7-output" class="output-box"></div>
+    </section>
+
+    <!-- Q8 -->
+    <section class="question-card">
+      <h3>Q8. Calculate Total Price of Products</h3>
+      <p class="question-desc">Create a <code>shoppingCart</code> object and calculate the total price using a <code>for...in</code> loop.</p>
+      <div id="object-q8-output" class="output-box"></div>
+    </section>
+
+    <!-- Q9 -->
+    <section class="question-card">
+      <h3>Q9. Update Object Property Using User Input</h3>
+      <p class="question-desc">Ask the user to enter a new address using <code>prompt()</code>, update <code>student.address</code>, and display the updated object.</p>
+      <button type="button" class="btn" onclick="runObjectQ9()">Run Q9 (Update Address with prompt)</button>
+      <div id="object-q9-output" class="output-box">Current Student: name: "Ram", age: 20, section: "A", address: "Kathmandu"
+Click the button above to enter a new address using prompt().</div>
+    </section>
+
+    <!-- Q10 -->
+    <section class="question-card">
+      <h3>Q10. Find a Specific Value in an Object</h3>
+      <p class="question-desc">Check whether <code>student.marks</code> is greater than or equal to 40 and display Pass or Fail.</p>
+      <div id="object-q10-output" class="output-box"></div>
+    </section>
+
+    <!-- Bonus Q11 -->
+    <section class="question-card bonus-card">
+      <h3>Bonus Q11. Student Management System Using Objects</h3>
+      <p class="question-desc">Perform all 10 operations on the <code>student</code> object: display, add phone number, update address, update marks, check pass/fail, add college, delete age, check rollNumber, loop properties, and display final object.</p>
+      <button type="button" class="btn" onclick="runObjectQ11()">Run Bonus Q11 (with prompt)</button>
+      <div id="object-q11-output" class="output-box">Click the button above to run the Student Management System using prompt() for phone number and address.</div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Aayush Chaudhary | HTML, CSS &amp; JavaScript Assignment</p>
+    </div>
+  </footer>
+
+  <script src="object.js"></script>
+</body>
+</html>

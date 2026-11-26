@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Array Manipulation - Aayush Chaudhary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>Topic 1: Array Manipulation</h1>
+      <p>HTML, CSS &amp; JavaScript Assignment &mdash; Aayush Chaudhary</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container nav-links">
+      <a href="index.html">Home</a>
+      <a href="array.html" class="active">Array Manipulation</a>
+      <a href="object.html">Object Manipulation</a>
+      <a href="functions.html">Functions</a>
+      <a href="dom.html">DOM Manipulation</a>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+
+    <section class="intro-box">
+      <h2>Array Manipulation (Q1 &ndash; Q10 &amp; Bonus Q11)</h2>
+      <p>
+        These programs demonstrate basic JavaScript array operations using <code>for</code> loops,
+        <code>push()</code>, <code>pop()</code>, <code>shift()</code>, <code>unshift()</code>,
+        <code>includes()</code>, index updates, and <code>reverse()</code>.
+        Results are shown below and also logged to the browser Console.
+      </p>
+    </section>
+
+    <!-- Q1 -->
+    <section class="question-card">
+      <h3>Q1. Create and Display an Array</h3>
+      <p class="question-desc">Create an array containing the names of 5 students and display all names using a <code>for</code> loop.</p>
+      <div id="array-q1-output" class="output-box"></div>
+    </section>
+
+    <!-- Q2 -->
+    <section class="question-card">
+      <h3>Q2. Add Elements to an Array</h3>
+      <p class="question-desc">Create an array of 5 fruit names. Ask the user for a new fruit name using <code>prompt()</code> and add it using <code>push()</code>.</p>
+      <button type="button" class="btn" onclick="runArrayQ2()">Run Q2 (Add Fruit with prompt)</button>
+      <div id="array-q2-output" class="output-box">Initial Fruits: Apple, Banana, Mango, Orange, Grapes
+Click the button above to enter a new fruit using prompt().</div>
+    </section>
+
+    <!-- Q3 -->
+    <section class="question-card">
+      <h3>Q3. Remove the Last Element</h3>
+      <p class="question-desc">Create an array containing 6 numbers, remove the last element using <code>pop()</code>, and display the updated array.</p>
+      <div id="array-q3-output" class="output-box"></div>
+    </section>
+
+    <!-- Q4 -->
+    <section class="question-card">
+      <h3>Q4. Remove the First Element</h3>
+      <p class="question-desc">Create an array containing 5 city names, remove the first city using <code>shift()</code>, and display the remaining cities.</p>
+      <div id="array-q4-output" class="output-box"></div>
+    </section>
+
+    <!-- Q5 -->
+    <section class="question-card">
+      <h3>Q5. Add an Element at the Beginning</h3>
+      <p class="question-desc">Create an array containing 4 programming languages and add a new language at the beginning using <code>unshift()</code>.</p>
+      <div id="array-q5-output" class="output-box"></div>
+    </section>
+
+    <!-- Q6 -->
+    <section class="question-card">
+      <h3>Q6. Search for an Element</h3>
+      <p class="question-desc">Create an array of 8 student names, ask the user for a name using <code>prompt()</code>, and check using <code>includes()</code>.</p>
+      <button type="button" class="btn" onclick="runArrayQ6()">Run Q6 (Search Student with prompt)</button>
+      <div id="array-q6-output" class="output-box">Students List: Ram, Sita, Hari, Gita, Aayush, Nabin, Puja, Rohan
+Click the button above to search for a student name.</div>
+    </section>
+
+    <!-- Q7 -->
+    <section class="question-card">
+      <h3>Q7. Find the Sum of Array Elements</h3>
+      <p class="question-desc">Create an array containing 5 numbers and calculate their sum using a <code>for</code> loop.</p>
+      <div id="array-q7-output" class="output-box"></div>
+    </section>
+
+    <!-- Q8 -->
+    <section class="question-card">
+      <h3>Q8. Find the Largest Number</h3>
+      <p class="question-desc">Create an array containing 7 numbers and find the largest number using a loop and <code>if</code> condition.</p>
+      <div id="array-q8-output" class="output-box"></div>
+    </section>
+
+    <!-- Q9 -->
+    <section class="question-card">
+      <h3>Q9. Update an Array Element</h3>
+      <p class="question-desc">Create an array containing 5 subject names and replace the third subject with <code>"JavaScript"</code>.</p>
+      <div id="array-q9-output" class="output-box"></div>
+    </section>
+
+    <!-- Q10 -->
+    <section class="question-card">
+      <h3>Q10. Reverse an Array</h3>
+      <p class="question-desc">Create an array containing 5 numbers and reverse it using <code>reverse()</code> (and also using a <code>for</code> loop).</p>
+      <div id="array-q10-output" class="output-box"></div>
+    </section>
+
+    <!-- Bonus Q11 -->
+    <section class="question-card bonus-card">
+      <h3>Bonus Q11. Student Marks Management System</h3>
+      <p class="question-desc">Manage student marks: display, add with <code>push()</code>, remove with <code>pop()</code>, find total, average, highest, lowest, passed count, passed marks, and updated array.</p>
+      <div id="array-q11-output" class="output-box"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Aayush Chaudhary | HTML, CSS &amp; JavaScript Assignment</p>
+    </div>
+  </footer>
+
+  <script src="array.js"></script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Manipulation - Aayush Chaudhary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>Topic 4: DOM Manipulation</h1>
+      <p>HTML, CSS &amp; JavaScript Assignment &mdash; Aayush Chaudhary</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container nav-links">
+      <a href="index.html">Home</a>
+      <a href="array.html">Array Manipulation</a>
+      <a href="object.html">Object Manipulation</a>
+      <a href="functions.html">Functions</a>
+      <a href="dom.html" class="active">DOM Manipulation</a>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+
+    <section class="intro-box">
+      <h2>JavaScript DOM Manipulation (Q1 &ndash; Q10 &amp; Bonus Q11)</h2>
+      <p>
+        Interactive exercises using <code>document.getElementById()</code>, <code>textContent</code>,
+        <code>.value</code>, <code>style</code>, <code>classList</code>, <code>createElement()</code>,
+        <code>appendChild()</code>, <code>lastElementChild</code>, and <code>remove()</code>.
+      </p>
+    </section>
+
+    <!-- Q1 -->
+    <section class="question-card">
+      <h3>Q1. Change Text Using JavaScript</h3>
+      <p class="question-desc">Click the button to change the heading text.</p>
+      <div class="demo-box">
+        <h4 id="dom-q1-heading">Welcome to My Website</h4>
+        <div class="button-group">
+          <button type="button" class="btn" onclick="changeHeadingText()">Change Text</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Q2 -->
+    <section class="question-card">
+      <h3>Q2. Change Background Color</h3>
+      <p class="question-desc">Click Red, Green, or Blue to change the paragraph's background color.</p>
+      <div class="demo-box">
+        <p id="dom-q2-para" style="padding: 10px; border-radius: 4px;">
+          This paragraph changes its background color when you click the buttons below.
+        </p>
+        <div class="button-group">
+          <button type="button" class="btn btn-red" onclick="changeBgColor('red')">Red</button>
+          <button type="button" class="btn btn-green" onclick="changeBgColor('green')">Green</button>
+          <button type="button" class="btn btn-blue" onclick="changeBgColor('blue')">Blue</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Q3 -->
+    <section class="question-card">
+      <h3>Q3. Show and Hide Password</h3>
+      <p class="question-desc">Toggle the password input between hidden and visible.</p>
+      <div class="demo-box">
+        <form onsubmit="return false;">
+          <div class="form-group">
+            <label for="dom-q3-username">Username:</label>
+            <input type="text" id="dom-q3-username" placeholder="Enter username">
+          </div>
+          <div class="form-group">
+            <label for="dom-q3-password">Password:</label>
+            <input type="password" id="dom-q3-password" placeholder="Enter password">
+          </div>
+          <button type="button" id="dom-q3-btn" class="btn" onclick="togglePassword()">Show Password</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Q4 -->
+    <section class="question-card">
+      <h3>Q4. Display User Input</h3>
+      <p class="question-desc">Enter a student's name and click Submit to display a welcome message.</p>
+      <div class="demo-box">
+        <div class="form-group">
+          <label for="dom-q4-name">Student Name:</label>
+          <input type="text" id="dom-q4-name" placeholder="e.g., Ram">
+        </div>
+        <button type="button" class="btn" onclick="displayStudentGreeting()">Submit</button>
+        <p id="dom-q4-result" class="message-text"></p>
+      </div>
+    </section>
+
+    <!-- Q5 -->
+    <section class="question-card">
+      <h3>Q5. Simple Counter Application</h3>
+      <p class="question-desc">Use separate functions to Increment, Decrement, and Reset the counter.</p>
+      <div class="demo-box">
+        <h2 id="dom-q5-count" style="font-size: 32px; margin-bottom: 10px;">0</h2>
+        <div class="button-group">
+          <button type="button" class="btn" onclick="incrementCount()">Increment</button>
+          <button type="button" class="btn btn-secondary" onclick="decrementCount()">Decrement</button>
+          <button type="button" class="btn btn-danger" onclick="resetCount()">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Q6 -->
+    <section class="question-card">
+      <h3>Q6. Change Image Using DOM</h3>
+      <p class="question-desc">Click the button to change the displayed image from Cat to Dog (and back).</p>
+      <div class="demo-box">
+        <img id="myImage" src="cat.svg" alt="Cat" class="dom-image">
+        <button type="button" class="btn" onclick="changeAnimalImage()">Change Image</button>
+      </div>
+    </section>
+
+    <!-- Q7 -->
+    <section class="question-card">
+      <h3>Q7. Add New Items to a List</h3>
+      <p class="question-desc">Enter an item (e.g., Apple, Banana, Mango) and click Add Item to add it to the list.</p>
+      <div class="demo-box">
+        <div class="form-group">
+          <label for="dom-q7-input">Item Name:</label>
+          <input type="text" id="dom-q7-input" placeholder="Enter item name">
+        </div>
+        <button type="button" class="btn" onclick="addListItem()">Add Item</button>
+        <p id="dom-q7-msg" class="message-text error-msg"></p>
+        <ul id="dom-q7-list" class="simple-list"></ul>
+      </div>
+    </section>
+
+    <!-- Q8 -->
+    <section class="question-card">
+      <h3>Q8. Remove an Element from a List</h3>
+      <p class="question-desc">Click the button to remove the last student name from the list using <code>lastElementChild</code> and <code>remove()</code>.</p>
+      <div class="demo-box">
+        <ul id="dom-q8-list" class="simple-list">
+          <li>Ram</li>
+          <li>Sita</li>
+          <li>Hari</li>
+          <li>Gita</li>
+          <li>Aayush</li>
+        </ul>
+        <div class="button-group">
+          <button type="button" class="btn btn-danger" onclick="removeLastStudent()">Remove Last Student</button>
+        </div>
+        <p id="dom-q8-msg" class="message-text"></p>
+      </div>
+    </section>
+
+    <!-- Q9 -->
+    <section class="question-card">
+      <h3>Q9. Simple Form Validation Using DOM</h3>
+      <p class="question-desc">Checks: all fields filled, name at least 3 chars, email contains <code>@</code>, and password at least 6 chars.</p>
+      <div class="demo-box">
+        <form onsubmit="validateRegistrationForm(event)">
+          <div class="form-group">
+            <label for="dom-q9-name">Name:</label>
+            <input type="text" id="dom-q9-name" placeholder="Enter your name">
+          </div>
+          <div class="form-group">
+            <label for="dom-q9-email">Email:</label>
+            <input type="text" id="dom-q9-email" placeholder="Enter your email">
+          </div>
+          <div class="form-group">
+            <label for="dom-q9-password">Password:</label>
+            <input type="password" id="dom-q9-password" placeholder="At least 6 characters">
+          </div>
+          <button type="submit" class="btn">Submit</button>
+        </form>
+        <p id="dom-q9-msg" class="message-text"></p>
+      </div>
+    </section>
+
+    <!-- Q10 -->
+    <section class="question-card">
+      <h3>Q10. Change CSS Class Using DOM</h3>
+      <p class="question-desc">Click Apply Styling to make the heading blue and style the paragraph (light gray background, 20px, bold).</p>
+      <div class="demo-box">
+        <h4 id="dom-q10-heading">JavaScript DOM</h4>
+        <p id="dom-q10-para" style="margin: 8px 0;">
+          The Document Object Model (DOM) allows JavaScript to dynamically update HTML content and CSS styles.
+        </p>
+        <button type="button" class="btn" onclick="applyCustomStyling()">Apply Styling</button>
+      </div>
+    </section>
+
+    <!-- Bonus Q11 -->
+    <section class="question-card bonus-card">
+      <h3>Bonus Q11. Student Management System Using JavaScript DOM</h3>
+      <p class="question-desc">Enter student details, validate inputs, add records dynamically to the table, delete individual records, or clear the form.</p>
+      <div class="demo-box">
+        <form id="student-form" onsubmit="return false;">
+          <div class="form-group">
+            <label for="stu-name">Student Name:</label>
+            <input type="text" id="stu-name" placeholder="e.g., Ram Sharma">
+          </div>
+          <div class="form-group">
+            <label for="stu-roll">Roll Number:</label>
+            <input type="text" id="stu-roll" placeholder="e.g., 101">
+          </div>
+          <div class="form-group">
+            <label for="stu-section">Section:</label>
+            <input type="text" id="stu-section" placeholder="e.g., A">
+          </div>
+          <div class="form-group">
+            <label for="stu-age">Age:</label>
+            <input type="number" id="stu-age" placeholder="e.g., 20">
+          </div>
+          <div class="form-group">
+            <label for="stu-address">Address:</label>
+            <input type="text" id="stu-address" placeholder="e.g., Kathmandu">
+          </div>
+          <div class="form-group">
+            <label for="stu-phone">Phone Number:</label>
+            <input type="text" id="stu-phone" placeholder="e.g., 9800000000">
+          </div>
+          <div class="button-group">
+            <button type="button" class="btn" onclick="addStudentRecord()">Add Student</button>
+            <button type="button" class="btn btn-secondary" onclick="clearStudentForm()">Clear Form</button>
+          </div>
+        </form>
+
+        <p id="stu-msg" class="message-text"></p>
+
+        <h4 style="margin-top: 16px;">Student Records</h4>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Roll No.</th>
+                <th>Name</th>
+                <th>Section</th>
+                <th>Age</th>
+                <th>Address &amp; Phone</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="student-table-body">
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Aayush Chaudhary | HTML, CSS &amp; JavaScript Assignment</p>
+    </div>
+  </footer>
+
+  <script src="dom.js"></script>
+</body>
+</html>

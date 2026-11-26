@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160">
+  <rect width="200" height="160" fill="#fff7ed" rx="10"/>
+  <!-- Cat Ears -->
+  <polygon points="58,55 70,22 90,46" fill="#f97316"/>
+  <polygon points="142,55 130,22 110,46" fill="#f97316"/>
+  <polygon points="64,50 72,30 85,46" fill="#fed7aa"/>
+  <polygon points="136,50 128,30 115,46" fill="#fed7aa"/>
+  <!-- Cat Head -->
+  <circle cx="100" cy="78" r="42" fill="#fb923c"/>
+  <!-- Eyes -->
+  <circle cx="84" cy="72" r="5" fill="#1f2937"/>
+  <circle cx="116" cy="72" r="5" fill="#1f2937"/>
+  <circle cx="85" cy="70" r="1.5" fill="#ffffff"/>
+  <circle cx="117" cy="70" r="1.5" fill="#ffffff"/>
+  <!-- Nose -->
+  <polygon points="95,84 105,84 100,90" fill="#ec4899"/>
+  <!-- Mouth -->
+  <path d="M92,94 Q100,100 100,90 Q100,100 108,94" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <!-- Whiskers -->
+  <line x1="48" y1="78" x2="74" y2="82" stroke="#1f2937" stroke-width="2"/>
+  <line x1="48" y1="88" x2="74" y2="88" stroke="#1f2937" stroke-width="2"/>
+  <line x1="126" y1="82" x2="152" y2="78" stroke="#1f2937" stroke-width="2"/>
+  <line x1="126" y1="88" x2="152" y2="88" stroke="#1f2937" stroke-width="2"/>
+  <text x="100" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#9a3412">Cat</text>
+</svg>
